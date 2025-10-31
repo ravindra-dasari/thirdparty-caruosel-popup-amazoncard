@@ -1,0 +1,20 @@
+.prime-video-container {
+  background-color: #000000;
+  min-height: 100vh;
+  font-family: 'Roboto';
+  color: #ffffff;
+}
+
+.prime-video-banner {
+  width: 100%;
+}
+
+.movies-container {
+  padding: 20px 40px;
+}
+
+.category-heading {
+  font-size: 24px;
+  color: #ffffff;
+  margin: 25px 0 15px;
+}
